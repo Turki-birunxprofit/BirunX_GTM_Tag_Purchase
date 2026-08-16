@@ -1,0 +1,7 @@
+homepage: "https://www.birunx.com"
+documentation: "https://www.birunx.com/en/help/google-tag-manager"
+
+versions:
+  # Latest version
+  - sha: 259a83a3328f57570a4134a9eec7d7e89fba2998
+    changeNotes: Initial release. Sends the order id together with the click-id cookies written by the All Pages tag. Carries no order money and no customer data.
