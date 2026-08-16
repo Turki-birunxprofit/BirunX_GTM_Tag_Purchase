@@ -36,15 +36,15 @@ shopper's email or phone never has to enter the browser at all.
 
 ## Configuration
 
-| Field                           | Required | Notes                                                                       |
-| ------------------------------- | -------- | --------------------------------------------------------------------------- |
-| **Your Store ID (Required)**    | Yes      | 16 hexadecimal characters, from the BirunX dashboard, Integrations → GTM.   |
-| **DataLayer Schema**            | No       | Which schema your platform pushes. `Auto` tries the known ones in order.    |
-| **Order ID (Override)**         | No       | Fill in to override the dataLayer, or when the schema is `Salla`/`Custom`.  |
+| Field                           | Required | Notes                                                                                                           |
+| ------------------------------- | -------- | --------------------------------------------------------------------------------------------------------------- |
+| **Your Store ID (Required)**    | Yes      | 16 hexadecimal characters, from the BirunX dashboard, Integrations → GTM.                                       |
+| **DataLayer Schema**            | No       | Which schema your platform pushes. `Auto` tries the known ones in order.                                        |
+| **Order ID (Override)**         | No       | Fill in to override the dataLayer, or when the schema is `Salla`/`Custom`.                                      |
 | **Consent Mode**                | No       | How consent is evaluated before identifiers are sent. Same options as the All Pages tag; keep the two the same. |
-| **Statistics Consent Variable** | No       | Used only when Consent Mode is `Custom`.                                    |
-| **Marketing Consent Variable**  | No       | Used only when Consent Mode is `Custom`.                                    |
-| **Debug Mode**                  | No       | Logs to the browser console.                                                |
+| **Statistics Consent Variable** | No       | Used only when Consent Mode is `Custom`.                                                                        |
+| **Marketing Consent Variable**  | No       | Used only when Consent Mode is `Custom`.                                                                        |
+| **Debug Mode**                  | No       | Logs to the browser console.                                                                                    |
 
 The destination is fixed at `https://api.birunx.com` and there is no field to
 change it — see the All Pages README for why.

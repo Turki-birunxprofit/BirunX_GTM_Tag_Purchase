@@ -1,5 +1,5 @@
-homepage: "https://www.birunx.com"
-documentation: "https://www.birunx.com/en/help/google-tag-manager"
+homepage: 'https://www.birunx.com'
+documentation: 'https://www.birunx.com/en/help/google-tag-manager'
 
 versions:
   # Latest version
