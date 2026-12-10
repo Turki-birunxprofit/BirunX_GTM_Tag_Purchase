@@ -22,7 +22,7 @@ ___INFO___
   "brand": {
     "id": "github.com_Turki-birunxprofit",
     "displayName": "BirunX",
-    "thumbnail": "data:image/png;base64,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\u003d\u003d"
+    "thumbnail": "data:image/png;base64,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"
   },
   "containerContexts": [
     "WEB"
@@ -158,7 +158,7 @@ ___TEMPLATE_PARAMETERS___
     "type": "TEXT",
     "name": "statisticsConsent",
     "displayName": "Statistics Consent Variable",
-    "help": "GTM variable or value: granted / denied.",
+    "help": "GTM variable or value. Only granted (or true) sends; denied, an unrecognised value, and an empty variable all withhold it.",
     "simpleValueType": true,
     "notSetText": "{{DLV - consent.statistics}}",
     "enablingConditions": [
@@ -173,7 +173,7 @@ ___TEMPLATE_PARAMETERS___
     "type": "TEXT",
     "name": "marketingConsent",
     "displayName": "Marketing Consent Variable",
-    "help": "GTM variable or value: granted / denied. Denied → the beacon fires without click IDs.",
+    "help": "GTM variable or value. Only granted (or true) sends; denied, an unrecognised value, and an empty variable all withhold it — the beacon still fires, without click IDs.",
     "simpleValueType": true,
     "notSetText": "{{DLV - consent.marketing}}",
     "enablingConditions": [
@@ -188,6 +188,7 @@ ___TEMPLATE_PARAMETERS___
     "type": "CHECKBOX",
     "name": "debugMode",
     "checkboxText": "Debug Mode",
+    "help": "Prints the tag's decisions to the browser console while GTM Preview is open. It prints nothing on a published container: this template's logging permission is deliberately scoped to Preview only.",
     "simpleValueType": true,
     "defaultValue": false
   }
@@ -238,8 +239,11 @@ if (data.consentType === 'basic') {
 } else if (data.consentType === 'custom') {
   var mc = data.marketingConsent;
   var sc = data.statisticsConsent;
-  sendIdentifiers = (mc !== 'denied' && mc !== 'false' && mc !== false);
-  sendStatistics = (sc !== 'denied' && sc !== 'false' && sc !== false);
+  // An EXPLICIT grant, not the absence of a refusal - see the fuller note in
+  // all-pages/template.tpl. Accepting anything that merely was not 'denied' sent
+  // identifiers on an empty or misspelled variable. Direction: fewer beacons.
+  sendIdentifiers = (mc === 'granted' || mc === true || mc === 'true');
+  sendStatistics = (sc === 'granted' || sc === true || sc === 'true');
 } else {
   // 'respect' (default) — Consent Mode v2
   sendIdentifiers = isConsentGranted('ad_storage') && isConsentGranted('ad_user_data');
