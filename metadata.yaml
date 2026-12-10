@@ -3,5 +3,7 @@ documentation: 'https://www.birunx.com/en/help/google-tag-manager'
 
 versions:
   # Latest version
+  - sha: 7a465ea339f58333f588cf98a83e6b767a95f677
+    changeNotes: Custom consent mode now sends identifiers only on an explicit grant (granted or true); an empty or unrecognised value withholds them. Icon resized to 96x96 to match the gallery style guide.
   - sha: 259a83a3328f57570a4134a9eec7d7e89fba2998
     changeNotes: Initial release. Sends the order id together with the click-id cookies written by the All Pages tag. Carries no order money and no customer data.
