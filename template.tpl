@@ -41,7 +41,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "TEXT",
     "name": "siteId",
-    "displayName": "Your Store ID (Required)",
+    "displayName": "Your store ID (required)",
     "help": "From BirunX dashboard → Integrations → Tracking (GTM). Sixteen characters, digits and A–F only. Use the same value as the \"BirunX — All Pages\" tag.",
     "simpleValueType": true,
     "notSetText": "e.g. 26409E3FFC19EAA4",
@@ -62,23 +62,23 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "dataLayerGroup",
-    "displayName": "DataLayer Setup",
+    "displayName": "Data layer setup",
     "groupStyle": "ZIPPY_OPEN",
     "subParams": [
       {
         "type": "SELECT",
         "name": "dataLayerSchema",
-        "displayName": "DataLayer Schema",
+        "displayName": "Data layer schema",
         "help": "Where this tag should read the order ID from. When unsure, leave it on Auto — Auto tries every schema below in turn and stops at the first one that has an order ID.",
         "macrosInSelect": false,
         "selectItems": [
           {
             "value": "auto",
-            "displayValue": "Auto (Default) — Detect Schema Automatically"
+            "displayValue": "Auto (default) — detect the schema automatically"
           },
           {
             "value": "salla",
-            "displayValue": "Salla — Use the Order ID override below (map 0.order_id via GTM DLV)"
+            "displayValue": "Salla — use the order ID override below (map 0.order_id via GTM DLV)"
           },
           {
             "value": "ga_universal",
@@ -90,15 +90,15 @@ ___TEMPLATE_PARAMETERS___
           },
           {
             "value": "ga4_event",
-            "displayValue": "eventModel.transaction_id — GA4 Custom Event"
+            "displayValue": "eventModel.transaction_id — GA4 custom event"
           },
           {
             "value": "generic",
-            "displayValue": "transactionId — Generic Top-Level"
+            "displayValue": "transactionId — generic top-level"
           },
           {
             "value": "custom",
-            "displayValue": "Custom — Map the Order ID manually"
+            "displayValue": "Custom — map the order ID manually"
           }
         ],
         "simpleValueType": true,
@@ -109,7 +109,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "GROUP",
     "name": "fieldValuesGroup",
-    "displayName": "Order ID (Override)",
+    "displayName": "Order ID (override)",
     "groupStyle": "ZIPPY_OPEN",
     "subParams": [
       {
@@ -130,25 +130,25 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "SELECT",
     "name": "consentType",
-    "displayName": "Consent Mode",
+    "displayName": "Consent mode",
     "help": "How the tag responds to the visitor\u0027s consent choice. Keep this identical to your \"BirunX — All Pages\" tag. If your store has no consent banner there is no signal to read, so the tag simply sends — nothing is lost.",
     "macrosInSelect": false,
     "selectItems": [
       {
         "value": "respect",
-        "displayValue": "Google Consent Mode (Recommended)"
+        "displayValue": "Google Consent Mode (recommended)"
       },
       {
         "value": "basic",
-        "displayValue": "Basic Consent — ad_storage Only"
+        "displayValue": "Basic consent — ad_storage only"
       },
       {
         "value": "strict",
-        "displayValue": "Strict Consent — ad_storage + analytics_storage"
+        "displayValue": "Strict consent — ad_storage + analytics_storage"
       },
       {
         "value": "custom",
-        "displayValue": "Custom — Map Consent Variables"
+        "displayValue": "Custom — map consent variables"
       }
     ],
     "simpleValueType": true,
@@ -157,7 +157,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "TEXT",
     "name": "statisticsConsent",
-    "displayName": "Statistics Consent Variable",
+    "displayName": "Statistics consent variable",
     "help": "GTM variable or value. Only granted (or true) sends; denied, an unrecognised value, and an empty variable all withhold it.",
     "simpleValueType": true,
     "notSetText": "{{DLV - consent.statistics}}",
@@ -172,7 +172,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "TEXT",
     "name": "marketingConsent",
-    "displayName": "Marketing Consent Variable",
+    "displayName": "Marketing consent variable",
     "help": "GTM variable or value. Only granted (or true) sends; denied, an unrecognised value, and an empty variable all withhold it — the beacon still fires, without click IDs.",
     "simpleValueType": true,
     "notSetText": "{{DLV - consent.marketing}}",
@@ -187,7 +187,7 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "CHECKBOX",
     "name": "debugMode",
-    "checkboxText": "Debug Mode",
+    "checkboxText": "Debug mode",
     "help": "Prints the tag's decisions to the browser console while GTM Preview is open. It prints nothing on a published container: this template's logging permission is deliberately scoped to Preview only.",
     "simpleValueType": true,
     "defaultValue": false

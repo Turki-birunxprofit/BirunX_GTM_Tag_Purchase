@@ -38,13 +38,13 @@ shopper's email or phone never has to enter the browser at all.
 
 | Field                           | Required | Notes                                                                                                             |
 | ------------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Your Store ID (Required)**    | Yes      | 16 hexadecimal characters, from the BirunX dashboard, Integrations → GTM.                                         |
-| **DataLayer Schema**            | No       | Which schema your platform pushes. `Auto` tries the known ones in order.                                          |
-| **Order ID (Override)**         | No       | Fill in to override the dataLayer, or when the schema is `Salla`/`Custom`.                                        |
-| **Consent Mode**                | No       | How consent is evaluated before identifiers are sent. Same options as the All Pages tag; keep the two the same.   |
-| **Statistics Consent Variable** | No       | Used only when Consent Mode is `Custom`. Only `granted` (or `true`) sends.                                        |
-| **Marketing Consent Variable**  | No       | Used only when Consent Mode is `Custom`. Only `granted` (or `true`) sends.                                        |
-| **Debug Mode**                  | No       | Prints the tag's decisions to the console while GTM Preview is open. Nothing is printed on a published container. |
+| **Your store ID (required)**    | Yes      | 16 hexadecimal characters, from the BirunX dashboard, Integrations → GTM.                                         |
+| **Data layer schema**           | No       | Which schema your platform pushes. `Auto` tries the known ones in order.                                          |
+| **Order ID (override)**         | No       | Fill in to override the dataLayer, or when the schema is `Salla`/`Custom`.                                        |
+| **Consent mode**                | No       | How consent is evaluated before identifiers are sent. Same options as the All Pages tag; keep the two the same.   |
+| **Statistics consent variable** | No       | Used only when consent mode is `Custom`. Only `granted` (or `true`) sends.                                        |
+| **Marketing consent variable**  | No       | Used only when consent mode is `Custom`. Only `granted` (or `true`) sends.                                        |
+| **Debug mode**                  | No       | Prints the tag's decisions to the console while GTM Preview is open. Nothing is printed on a published container. |
 
 The destination is fixed at `https://api.birunx.com` and there is no field to
 change it — see the All Pages README for why.
@@ -70,7 +70,7 @@ identifier, so it cannot be declared in a `read_data_layer` permission, and GTM
 will not grant access to it.
 
 Selecting the **Salla** schema therefore skips dataLayer reads entirely. Fill in
-**Order ID (Override)** yourself with a GTM Data Layer Variable reading
+**Order ID (override)** yourself with a GTM Data Layer Variable reading
 `0.order_id`. This is standard GTM practice.
 
 ## Data sent
