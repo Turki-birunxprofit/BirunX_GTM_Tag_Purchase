@@ -3,6 +3,8 @@ documentation: 'https://www.birunx.com/en/help/google-tag-manager'
 
 versions:
   # Latest version
+  - sha: ebf177512a3c906f40ab35483f92de8d43123604
+    changeNotes: Field labels and options in sentence case, per the gallery style guide. No change to behaviour.
   - sha: 7a465ea339f58333f588cf98a83e6b767a95f677
     changeNotes: Custom consent mode now sends identifiers only on an explicit grant (granted or true); an empty or unrecognised value withholds them. Icon resized to 96x96 to match the gallery style guide.
   - sha: 259a83a3328f57570a4134a9eec7d7e89fba2998
